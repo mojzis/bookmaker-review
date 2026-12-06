@@ -1,0 +1,275 @@
+{
+ "exported": "2026-12-06T20:17:45+00:00",
+ "data_sha": "d0186c1-dirty",
+ "draft": false,
+ "variants": {
+  "color-captions": {
+   "pages": [
+    {
+     "file": "color-captions/page-1.71c6ab84.png",
+     "width": 840.0,
+     "height": 1188.0,
+     "panels": [
+      {
+       "panel_id": "zasnuby",
+       "box": {
+        "x": 48.0,
+        "y": 88.0,
+        "w": 364.0,
+        "h": 314.7
+       },
+       "version": "1385f4b4"
+      },
+      {
+       "panel_id": "dilna",
+       "box": {
+        "x": 428.0,
+        "y": 88.0,
+        "w": 364.0,
+        "h": 314.7
+       },
+       "version": "ec329920"
+      },
+      {
+       "panel_id": "synagoga",
+       "box": {
+        "x": 48.0,
+        "y": 418.7,
+        "w": 364.0,
+        "h": 314.7
+       },
+       "version": "71699683"
+      },
+      {
+       "panel_id": "sen",
+       "box": {
+        "x": 428.0,
+        "y": 418.7,
+        "w": 364.0,
+        "h": 314.7
+       },
+       "version": "066408e0"
+      },
+      {
+       "panel_id": "svatba",
+       "box": {
+        "x": 48.0,
+        "y": 749.3,
+        "w": 364.0,
+        "h": 314.7
+       },
+       "version": "c3ee1efd"
+      },
+      {
+       "panel_id": "soupis",
+       "box": {
+        "x": 428.0,
+        "y": 749.3,
+        "w": 364.0,
+        "h": 314.7
+       },
+       "version": "64adbf77"
+      }
+     ]
+    },
+    {
+     "file": "color-captions/page-2.ed1531c4.png",
+     "width": 840.0,
+     "height": 1188.0,
+     "panels": [
+      {
+       "panel_id": "cesta",
+       "box": {
+        "x": 48.0,
+        "y": 48.0,
+        "w": 364.0,
+        "h": 344.7
+       },
+       "version": "10befd34"
+      },
+      {
+       "panel_id": "nemisto",
+       "box": {
+        "x": 428.0,
+        "y": 48.0,
+        "w": 364.0,
+        "h": 344.7
+       },
+       "version": "5a1c0f38"
+      },
+      {
+       "panel_id": "egypt-sen",
+       "box": {
+        "x": 48.0,
+        "y": 408.7,
+        "w": 364.0,
+        "h": 329.7
+       },
+       "version": "225239a8"
+      },
+      {
+       "panel_id": "egypt",
+       "box": {
+        "x": 428.0,
+        "y": 408.7,
+        "w": 364.0,
+        "h": 329.7
+       },
+       "version": "5d036cbe"
+      }
+     ]
+    }
+   ],
+   "panels": {
+    "zasnuby": "1385f4b4",
+    "dilna": "ec329920",
+    "synagoga": "71699683",
+    "sen": "066408e0",
+    "svatba": "c3ee1efd",
+    "soupis": "64adbf77",
+    "cesta": "10befd34",
+    "nemisto": "5a1c0f38",
+    "egypt-sen": "225239a8",
+    "egypt": "5d036cbe"
+   },
+   "pdf": "color-captions/josef-muz-ktery-naslouchal-color-captions.a6d12d46.pdf"
+  },
+  "bw-captions": {
+   "pages": [
+    {
+     "file": "bw-captions/page-1.8ba8171e.png",
+     "width": 840.0,
+     "height": 1188.0,
+     "panels": [
+      {
+       "panel_id": "zasnuby",
+       "box": {
+        "x": 48.0,
+        "y": 88.0,
+        "w": 364.0,
+        "h": 314.7
+       },
+       "version": "c6ebe866"
+      },
+      {
+       "panel_id": "dilna",
+       "box": {
+        "x": 428.0,
+        "y": 88.0,
+        "w": 364.0,
+        "h": 314.7
+       },
+       "version": "44c77397"
+      },
+      {
+       "panel_id": "synagoga",
+       "box": {
+        "x": 48.0,
+        "y": 418.7,
+        "w": 364.0,
+        "h": 314.7
+       },
+       "version": "4b2831a0"
+      },
+      {
+       "panel_id": "sen",
+       "box": {
+        "x": 428.0,
+        "y": 418.7,
+        "w": 364.0,
+        "h": 314.7
+       },
+       "version": "a28a1224"
+      },
+      {
+       "panel_id": "svatba",
+       "box": {
+        "x": 48.0,
+        "y": 749.3,
+        "w": 364.0,
+        "h": 314.7
+       },
+       "version": "f0db3fe6"
+      },
+      {
+       "panel_id": "soupis",
+       "box": {
+        "x": 428.0,
+        "y": 749.3,
+        "w": 364.0,
+        "h": 314.7
+       },
+       "version": "717f161b"
+      }
+     ]
+    },
+    {
+     "file": "bw-captions/page-2.fd8c4ac1.png",
+     "width": 840.0,
+     "height": 1188.0,
+     "panels": [
+      {
+       "panel_id": "cesta",
+       "box": {
+        "x": 48.0,
+        "y": 48.0,
+        "w": 364.0,
+        "h": 344.7
+       },
+       "version": "78dab9a1"
+      },
+      {
+       "panel_id": "nemisto",
+       "box": {
+        "x": 428.0,
+        "y": 48.0,
+        "w": 364.0,
+        "h": 344.7
+       },
+       "version": "a6eeefda"
+      },
+      {
+       "panel_id": "egypt-sen",
+       "box": {
+        "x": 48.0,
+        "y": 408.7,
+        "w": 364.0,
+        "h": 329.7
+       },
+       "version": "508b4271"
+      },
+      {
+       "panel_id": "egypt",
+       "box": {
+        "x": 428.0,
+        "y": 408.7,
+        "w": 364.0,
+        "h": 329.7
+       },
+       "version": "89db6a41"
+      }
+     ]
+    }
+   ],
+   "panels": {
+    "zasnuby": "c6ebe866",
+    "dilna": "44c77397",
+    "synagoga": "4b2831a0",
+    "sen": "a28a1224",
+    "svatba": "f0db3fe6",
+    "soupis": "717f161b",
+    "cesta": "78dab9a1",
+    "nemisto": "a6eeefda",
+    "egypt-sen": "508b4271",
+    "egypt": "89db6a41"
+   },
+   "pdf": "bw-captions/josef-muz-ktery-naslouchal-bw-captions.2a6e3a24.pdf"
+  }
+ },
+ "onepager": {
+  "file": "onepager/onepager.ea85d5f7.png",
+  "pdf": "onepager/josef-muz-ktery-naslouchal-onepager.f2cb1ae1.pdf",
+  "width": 592,
+  "height": 840
+ }
+}

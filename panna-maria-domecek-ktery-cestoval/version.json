@@ -1,0 +1,127 @@
+{
+ "exported": "2026-12-06T21:12:28+00:00",
+ "data_sha": "3a0f3db-dirty",
+ "draft": false,
+ "variants": {
+  "color-captions": {
+   "pages": [
+    {
+     "file": "color-captions/page-1.201d3009.png",
+     "width": 840.0,
+     "height": 1188.0,
+     "panels": [
+      {
+       "panel_id": "domecek",
+       "box": {
+        "x": 48.0,
+        "y": 88.0,
+        "w": 364.0,
+        "h": 299.7
+       },
+       "version": "6eaf6476"
+      },
+      {
+       "panel_id": "pozdraveni",
+       "box": {
+        "x": 428.0,
+        "y": 88.0,
+        "w": 364.0,
+        "h": 299.7
+       },
+       "version": "58743061"
+      },
+      {
+       "panel_id": "nazaret",
+       "box": {
+        "x": 48.0,
+        "y": 403.7,
+        "w": 364.0,
+        "h": 299.7
+       },
+       "version": "044226b8"
+      },
+      {
+       "panel_id": "poutnici",
+       "box": {
+        "x": 428.0,
+        "y": 403.7,
+        "w": 364.0,
+        "h": 299.7
+       },
+       "version": "37986fc1"
+      },
+      {
+       "panel_id": "lod",
+       "box": {
+        "x": 48.0,
+        "y": 719.3,
+        "w": 364.0,
+        "h": 299.7
+       },
+       "version": "1da5b38d"
+      },
+      {
+       "panel_id": "andele",
+       "box": {
+        "x": 428.0,
+        "y": 719.3,
+        "w": 364.0,
+        "h": 299.7
+       },
+       "version": "8fb29bc7"
+      }
+     ]
+    },
+    {
+     "file": "color-captions/page-2.6c07e54c.png",
+     "width": 840.0,
+     "height": 1188.0,
+     "panels": [
+      {
+       "panel_id": "loreto",
+       "box": {
+        "x": 48.0,
+        "y": 48.0,
+        "w": 364.0,
+        "h": 299.7
+       },
+       "version": "30f97ea5"
+      },
+      {
+       "panel_id": "praha",
+       "box": {
+        "x": 428.0,
+        "y": 48.0,
+        "w": 364.0,
+        "h": 299.7
+       },
+       "version": "2ee81c5c"
+      },
+      {
+       "panel_id": "zvony",
+       "box": {
+        "x": 48.0,
+        "y": 363.7,
+        "w": 744.0,
+        "h": 538.0
+       },
+       "version": "59ba7301"
+      }
+     ]
+    }
+   ],
+   "panels": {
+    "domecek": "6eaf6476",
+    "pozdraveni": "58743061",
+    "nazaret": "044226b8",
+    "poutnici": "37986fc1",
+    "lod": "1da5b38d",
+    "andele": "8fb29bc7",
+    "loreto": "30f97ea5",
+    "praha": "2ee81c5c",
+    "zvony": "59ba7301"
+   },
+   "pdf": "color-captions/panna-maria-domecek-ktery-cestoval-color-captions.295d1d8d.pdf"
+  }
+ }
+}
